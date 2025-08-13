@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>💻 Nandeeshwar's Web Portfolio</title>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <center>
+        <h1>💻 Nandeeshwar's Web Portfolio</h1>
+        <p>Showcasing HTML Skills using Tables</p>
+        <p>
+            <a href="#home">Home</a>&nbsp;&nbsp; |&nbsp;&nbsp;
+            <a href="#projects">Projects</a>&nbsp;&nbsp; |&nbsp;&nbsp;
+            <a href="#contact">Contact</a>
+        </p>
+    </center>
+    <hr>
+
+    <!-- Main Table Layout -->
+    <table border="1" width="100%">
+        <tr id="home">
+            <td colspan="2">
+                <table width="100%">
+                    <tr>
+                        <td width="70%">
+                            <h2>👤 About Me</h2>
+                           <p> Hello, I'm Nandeeshwar from medak in Telangana. I just graduated in Electronics and Communication Engineering and have been working on front-end web development since then. I enjoy coding with pure HTML and CSS</p>
+                       
+                        <td width="30%" align="center">
+                            <img src="https://via.placeholder.com/150?text=Nandeeshwar" alt="Photo" width="150">
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- Skills and Projects -->
+        <tr>
+            
+            <td width="50%">
+                <h2>🎯 Skills</h2>     
+                <ul>
+                    <li>HTML5 / CSS3</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>Python Basics</li>
+                    <li>Git & GitHub</li>
+                </ul>
+                <h3>📊 Skill Levels</h3>
+                <table border="1" width="100%">
+                    <tr>
+                        <th>Skill</th>
+                        <th>Level</th>
+                    </tr>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Expert</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Advanced</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Intermediate</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>Beginner</td>
+                    </tr>
+                </table>
+            </td>
+
+            <!-- Projects Section -->
+            <td width="50%" id="projects" valign="top">
+                <br><br>
+                <h2>📁 Projects</h2>
+                <ol>
+                    <li>Portfolio Website – Built using pure HTML tables and emojis.</li>
+                </ol>
+                <h3>🖼️ Screenshot</h3>
+                <img src="https://via.placeholder.com/300x200?text=Project+Preview" alt="Project Screenshot" width="300">
+            </td>
+        </tr>
+
+        <!-- Contact Section -->
+        <tr id="contact">
+            <td colspan="2">
+                <h2>📬 Contact Me</h2>
+                <form>
+                    <table width="100%">
+                        <tr>
+                            <td>Full Name:</td>
+                            <td><input type="text" name="fullname"></td>
+                        </tr>
+                        <tr>
+                            <td>Email:</td>
+                            <td><input type="email" name="email"></td>
+                        </tr>
+                        <tr>
+                            <td>Gender:</td>
+                            <td>
+                                <input type="radio" name="gender" value="male"> Male
+                                <input type="radio" name="gender" value="female"> Female
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Services Interested:</td>
+                            <td>
+                                <input type="checkbox" name="services" value="webdesign"> Web Design
+                                <input type="checkbox" name="services" value="seo"> SEO
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Country:</td>
+                            <td>
+                                <select name="country">
+                                    <option value="india">India</option>
+                                    <option value="usa">USA</option>
+                                    <option value="uk">UK</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Message:</td>
+                            <td><textarea name="message" rows="4" cols="30"></textarea></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                <input type="submit" value="Send Message">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+            <td colspan="2" align="center">
+                <p>Last Updated: August 2025</p>
+                <p>
+                    Created by Nandeeshwar |
+                    📧 Email: <a href="mailto:nandeeshwar@example.com">nandeeshwar@example.com</a> |
+                    🌐 Website: <a href="https://www.nandeeshwar.dev">www.nandeeshwar.dev</a>
+                </p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
